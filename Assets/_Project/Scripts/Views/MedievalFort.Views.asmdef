@@ -1,0 +1,17 @@
+{
+    "name": "MedievalFort.Views",
+    "rootNamespace": "MedievalFort.Views",
+    "references": [
+        "MedievalFort.Core",
+        "MedievalFort.Data"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
